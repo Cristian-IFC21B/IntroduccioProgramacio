@@ -24,13 +24,6 @@ let segundoByteValido;
 let tercerByteValido;
 let cuartoByteValido;
 
-// switch (direccionValida) {
-//     case (primerByte >= 0 && primerByte <= 255):
-//         direccionValida = true;
-//     default:
-//         direccionValida = false
-// }
-
 if (primerByte >= 0 && primerByte <= 255) {
     primerByteValido = true;
 } else {
