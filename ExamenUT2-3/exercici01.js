@@ -5,6 +5,8 @@ const NOM_EMPRESA = "NetLlevant";
 
 const ANY_ACTUAL = 2026;
 
+// todo correcto
+
 // 2.
 let nomEquip = "";
 let memoriaRAM = ""; // en GB
@@ -12,6 +14,8 @@ let capacitatDisc = ""; // en GB
 let anyDeCompra = "";
 let garantia = ""; // este valor es booleano
 let direccioIP = "";
+
+// es correcto, pero en la correción las variables las declara sin comillas
 
 // 3.
 nomEquip = prompt("Introduce el nombre del equipo: ");
@@ -69,3 +73,5 @@ console.log(`anyDeCompra: ${typeof(anyDeCompra)}`);
 console.log(`garantia: ${typeof(tieneGarantia)}`);
 console.log(`direccioIP: ${typeof(direccioIP)}`); /* La dirección IP tiene el tipo string porque el espacio entre comillas que dejamos
 es un valor que el motor de JavaScript considera como un string */
+
+// Este ejercicio es correcto, sin embargo me he tardado mucho tiempo en este ejercicio

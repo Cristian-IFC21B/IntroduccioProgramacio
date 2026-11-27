@@ -36,6 +36,8 @@ const PREU_SERVEIS_URGENTS = 15; // en euros
 
 const IVA = 0.21 // 21% aplicado
 
+// constantes están ok
+
 // 3. Cálculos
 let manoDeObra = "";
 manoDeObra = (horesMaObra * PREU_MA_OBRA);
