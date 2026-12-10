@@ -19,9 +19,8 @@ do {
         console.log(`Has seleccionado la opción: ${seleccion}`);
     } else if (seleccion == 0) {
         console.log("Gracias por visitar NETLLEVANT!");
-        0 == salir;
     } else {
         console.log("Opción no válida");
     }
-} while (seleccion >= 1 || seleccion <= 5);
+} while (seleccion >= 1 && seleccion <= 3);
 
