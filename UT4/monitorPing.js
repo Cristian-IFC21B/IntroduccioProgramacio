@@ -14,6 +14,8 @@ if (medidas < 3 || medidas > 10) {
 
 // Parte 2. Lectura de las medidas
 
+let paquetesPerdidos = 0;
+
 for (let i = 0; i < medidas; i++) {
     let ping = prompt("Introduce el ping para cada medida: ");
     ping = Number(ping);
@@ -24,7 +26,21 @@ for (let i = 0; i < medidas; i++) {
             ping = prompt("Vuelve a introducir el ping: ");
             console.log(`Ping número ${i + 1}`);
         }
+    } else if (ping == 0) { // Parte 3. Paquetes perdidos
+        console.log(`Medida ${i}: PERDIDA`);
+        i--;
+        paquetesPerdidos++;
+        if (paquetesPerdidos == 3) {
+            break;
+        } else {
+            continue;
+        }
+
+
     } else {
         console.log(`Ping número ${i + 1}`);
     }
 }
+
+console.log(paquetesPerdidos);
+
