@@ -1,7 +1,6 @@
 const prompt = require('prompt-sync')();
 
 let seleccion;
-let salir;
 
 do {
     console.log("==== NET LLEVANT ====");
